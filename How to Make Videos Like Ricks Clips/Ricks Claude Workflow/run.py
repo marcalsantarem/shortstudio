@@ -8,6 +8,7 @@ Commands:
     check   stories/<name>.json  check a story file for mistakes
     stills  stories/<name>.json  draw 2 still images per shot (fast look check)
     render  stories/<name>.json  make the finished video in out/
+    upload  stories/<name>.json  upload out/<name>.mp4 to YouTube (--privacy private|unlisted|public)
     voices                       download all 5 narrator voices and make a sample of each
 """
 import os
@@ -172,6 +173,10 @@ def main():
             fail("Fix the ❌ errors above, then run this again.")
         flag = "--stills-only" if cmd == "stills" else "--stills"
         sys.exit(0 if vrun(["-m", "engine.render", story, flag]) else 1)
+    elif cmd == "upload":
+        if not rest:
+            fail("Which story or video? Example:  run.py upload stories/misterio_11_setembro_sneha.json --privacy private")
+        sys.exit(subprocess.run([sys.executable, "-m", "engine.youtube"] + rest, cwd=ROOT, env=ENV).returncode)
     else:
         fail(f"Unknown command '{cmd}'. Run:  run.py help")
 
