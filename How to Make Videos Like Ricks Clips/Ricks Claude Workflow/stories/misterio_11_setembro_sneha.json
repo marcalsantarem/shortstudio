@@ -1,0 +1,662 @@
+{
+ "title": "A Médica que Sumiu na Véspera do 11 de Setembro",
+ "facts": "Dr. Sneha Anne Philip (31), physician living in Lower Manhattan two blocks from the World Trade Center. Last confirmed sighting on Sept 10, 2001 evening on Century 21 department store CCTV near the Twin Towers; she never returned home that night. At 8:43 AM on Sept 11 (3 minutes before Flight 11 struck the North Tower at 8:46 AM), her apartment building lobby camera captured an unconfirmed woman matching her silhouette, hair, and dress waiting near the elevator without shopping bags before abruptly walking back out. That evening, her husband Ron Lieberman returned to the apartment covered in WTC dust from an open window: there were paw prints from their two kittens and no human footprints; her passport, glasses, driver's license, and other credit cards were still inside. Her family and a private investigator believed she ran to help victims as a doctor; the NYPD noted personal and career difficulties and could not rule out voluntary disappearance or another fate. On Jan 31, 2008, a New York appeals court voted 4-1 (Matter of Philip, 2008 NY Slip Op 00630) to legally declare her a 9/11 victim; her name is on the National 9/11 Memorial, yet no physical proof of her fate has ever been found. Sources: https://en.wikipedia.org/wiki/Disappearance_of_Sneha_Anne_Philip , https://www.nycourts.gov/reporter/3dseries/2008/2008_00630.htm",
+ "voice": {
+  "name": "faber",
+  "speed": 1.14
+ },
+ "music": {
+  "mood": "mystery",
+  "bpm": 102,
+  "gain": 0.08,
+  "loudness": -18
+ },
+ "cast": {
+  "sneha": {
+   "body": "dress",
+   "coat": "#C85A53",
+   "hair": "long",
+   "hair_color": "#241C19",
+   "lanyard": true
+  },
+  "ron": {
+   "body": "shirt",
+   "coat": "#2C3E50",
+   "hair": "side",
+   "hair_color": "#3B2A1E",
+   "glasses": true
+  },
+  "detective": {
+   "body": "coat",
+   "coat": "#4A4E57",
+   "hat": "bowler",
+   "hair": "side",
+   "hair_color": "#6E6E6E",
+   "mustache": true
+  },
+  "judge": {
+   "body": "robe",
+   "coat": "#1E222B",
+   "hair": "receding",
+   "hair_color": "#BDBDBD",
+   "glasses": true
+  }
+ },
+ "places": {
+  "manhattan_night": {
+   "preset": "town_night",
+   "far": "city"
+  },
+  "city_day": {
+   "preset": "city_street",
+   "sky": "day"
+  },
+  "lobby": {
+   "preset": "office",
+   "wall": "#D8D3C8",
+   "floor": "marble",
+   "window": "city"
+  },
+  "apt_dust": {
+   "preset": "office",
+   "wall": "#9A9B9E",
+   "floor": "wood",
+   "window": "city",
+   "night": true
+  },
+  "smoke_street": {
+   "preset": "city_street",
+   "sky": "storm"
+  },
+  "office_nypd": {
+   "preset": "study",
+   "wall": "#7A848D",
+   "window": "square"
+  },
+  "court": {
+   "preset": "palace",
+   "wall": "#8C6D4F",
+   "floor": "wood",
+   "columns": true
+  }
+ },
+ "beats": [
+  {
+   "say": "Na véspera do *11 de setembro*, uma médica entrou numa loja",
+   "shot": "wide",
+   "place": "manhattan_night",
+   "camera": "push_in",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 320,
+     "walk_to": 580,
+     "walk_time": 2.4,
+     "pose": "hold",
+     "hold": "bag",
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "street_lamp",
+     "x": 160,
+     "y": 1800,
+     "scale": 1.15,
+     "lit": true,
+     "behind": true
+    },
+    {
+     "type": "sign",
+     "x": 840,
+     "y": 1760,
+     "scale": 1.1,
+     "text": "NOVA YORK"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "sting",
+     "at_word": "setembro"
+    }
+   ],
+   "pause": 0.1
+  },
+  {
+   "say": "e *desapareceu* sem deixar rastro.",
+   "shot": "closeup",
+   "place": "manhattan_night",
+   "camera": "punch",
+   "transition": "whip",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 540,
+     "pose": "think",
+     "face": "worried"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dark",
+     "strength": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "rumble",
+     "at_word": "desapareceu"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "Sneha Philip morava a *dois quarteirões* das Torres Gêmeas.",
+   "shot": "wide",
+   "place": "city_day",
+   "camera": "pan_right",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 320,
+     "pose": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "x": 800,
+     "y": 1760,
+     "scale": 1.1,
+     "color": "#B8C0C8",
+     "roof": "#4A5568",
+     "behind": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "pop",
+     "at_word": "dois"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "say": "Na noite do dia 10, câmeras a gravaram comprando. Depois, *sumiu*.",
+   "shot": "wide",
+   "place": "manhattan_night",
+   "camera": "slow_push",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 680,
+     "facing": -1,
+     "pose": "hold",
+     "hold": "bag",
+     "face": "neutral"
+    }
+   ],
+   "crowd": {
+    "n": 2,
+    "face": "neutral",
+    "y": 1540,
+    "scale": 1.3,
+    "seed": 11
+   },
+   "props": [
+    {
+     "type": "street_lamp",
+     "x": 220,
+     "y": 1800,
+     "scale": 1.1,
+     "lit": true,
+     "behind": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick"
+    },
+    {
+     "type": "sting",
+     "at_word": "sumiu"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "Dia 11, *8 e 43* da manhã.",
+   "shot": "card",
+   "place": "lobby",
+   "camera": "punch",
+   "transition": "flash",
+   "card": {
+    "text": "11 SET · 8:43",
+    "sub": "3 MINUTOS ANTES DO IMPACTO"
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    },
+    {
+     "type": "sting",
+     "at_word": "43"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "A câmera do prédio filmou sua *silhueta* esperando o elevador.",
+   "shot": "wide",
+   "place": "lobby",
+   "camera": "push_in",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 360,
+     "walk_to": 520,
+     "walk_time": 2.0,
+     "pose": "idle",
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "x": 830,
+     "y": 1400,
+     "scale": 1.2,
+     "text": "ELEVADOR"
+    },
+    {
+     "type": "wall_clock",
+     "x": 220,
+     "y": 620,
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "dark",
+     "strength": 0.28
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "pop",
+     "at_word": "silhueta"
+    }
+   ],
+   "pause": 0.12
+  },
+  {
+   "say": "Sem sacolas, ela deu meia-volta e *correu* para a rua.",
+   "continue": true,
+   "camera": "pan_left",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 520,
+     "facing": -1,
+     "walk_to": 180,
+     "walk_time": 2.2,
+     "pose": "run",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "rumble",
+     "at_word": "correu"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "À noite, o marido achou o apartamento coberto de *poeira*.",
+   "shot": "wide",
+   "place": "apt_dust",
+   "camera": "pull_out",
+   "transition": "whip",
+   "cast": [
+    {
+     "id": "ron",
+     "x": 300,
+     "pose": "reach",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 760,
+     "y": 1800,
+     "scale": 1.1
+    },
+    {
+     "type": "chair",
+     "x": 880,
+     "y": 1800,
+     "scale": 1.05,
+     "behind": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "strength": 0.85
+    },
+    {
+     "type": "smoke",
+     "strength": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "rumble",
+     "at_word": "poeira"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "say": "Havia pegadas dos gatos no chão… e *nenhuma* pegada humana.",
+   "shot": "closeup",
+   "place": "apt_dust",
+   "camera": "punch",
+   "cast": [
+    {
+     "id": "ron",
+     "x": 540,
+     "pose": "facepalm",
+     "face": "scared"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "strength": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "type": "sting",
+     "at_word": "nenhuma"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "Passaporte, óculos e cartões continuavam *intactos* lá dentro.",
+   "shot": "board",
+   "place": "apt_dust",
+   "camera": "slow_push",
+   "board": {
+    "title": "NO APARTAMENTO",
+    "write": [
+     {
+      "text": "PASSAPORTE",
+      "at_word": "passaporte",
+      "slot": 0,
+      "size": 86
+     },
+     {
+      "text": "ÓCULOS",
+      "at_word": "óculos",
+      "slot": 1,
+      "size": 86
+     },
+     {
+      "text": "CARTÕES",
+      "at_word": "cartões",
+      "slot": 2,
+      "size": 86,
+      "color": "#FFD166"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "id": "ron",
+     "x": 840,
+     "facing": -1,
+     "scale": 1.9,
+     "pose": "point",
+     "face": "confused"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "chalk",
+     "at_word": "passaporte"
+    },
+    {
+     "type": "chalk",
+     "at_word": "óculos"
+    },
+    {
+     "type": "ding",
+     "at_word": "intactos"
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "say": "A família acha que, como *médica*, ela correu para socorrer vítimas.",
+   "shot": "wide",
+   "place": "smoke_street",
+   "camera": "push_in",
+   "transition": "whip",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 300,
+     "walk_to": 660,
+     "walk_time": 2.4,
+     "pose": "run",
+     "face": "determined"
+    }
+   ],
+   "crowd": {
+    "n": 3,
+    "face": "scared",
+    "y": 1540,
+    "scale": 1.35,
+    "seed": 9
+   },
+   "fx": [
+    {
+     "type": "smoke",
+     "strength": 0.75
+    },
+    {
+     "type": "dust",
+     "strength": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "chime",
+     "at_word": "médica"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "say": "Já a polícia suspeitou que ela aproveitou o caos para *sumir*.",
+   "shot": "wide",
+   "place": "office_nypd",
+   "camera": "pan_left",
+   "cast": [
+    {
+     "id": "detective",
+     "x": 300,
+     "pose": "hold",
+     "hold": "paper",
+     "face": "smug"
+    },
+    {
+     "id": "ron",
+     "x": 760,
+     "facing": -1,
+     "pose": "arms_crossed",
+     "face": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 540,
+     "y": 1800,
+     "scale": 1.0,
+     "behind": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "sting",
+     "at_word": "sumir"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "Em 2008, por *quatro votos a um*, a Justiça decidiu:",
+   "shot": "card",
+   "place": "court",
+   "camera": "punch",
+   "transition": "flash",
+   "card": {
+    "text": "2008 · 4 A 1",
+    "sub": "TRIBUNAL DE NOVA YORK"
+   },
+   "sfx": [
+    {
+     "type": "sting",
+     "at_word": "quatro"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "say": "declarou Sneha vítima oficial, mas *ninguém* nunca provou a verdade.",
+   "shot": "wide",
+   "place": "court",
+   "camera": "slow_push",
+   "cast": [
+    {
+     "id": "judge",
+     "x": 300,
+     "pose": "point_up",
+     "face": "neutral"
+    },
+    {
+     "id": "ron",
+     "x": 760,
+     "facing": -1,
+     "pose": "think",
+     "face": "sad"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "rumble",
+     "at_word": "ninguém"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "Você acha que ela foi *ajudar* ou *desapareceu* de propósito?",
+   "shot": "closeup",
+   "place": "manhattan_night",
+   "camera": "push_in",
+   "transition": "whip",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 540,
+     "pose": "shrug",
+     "face": "confused"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    },
+    {
+     "type": "pop",
+     "at_word": "ajudar"
+    },
+    {
+     "type": "sting",
+     "at_word": "desapareceu"
+    }
+   ],
+   "pause": 0.18
+  },
+  {
+   "say": "*Curte o vídeo* e *segue o perfil* para mais mistérios reais!",
+   "shot": "wide",
+   "place": "city_day",
+   "camera": "pull_out",
+   "cast": [
+    {
+     "id": "sneha",
+     "x": 540,
+     "pose": "wave",
+     "face": "smile",
+     "anim": "bounce"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkles",
+     "strength": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "type": "chime"
+    },
+    {
+     "type": "ding",
+     "at_word": "curte"
+    },
+    {
+     "type": "pop",
+     "at_word": "segue"
+    }
+   ],
+   "pause": 0.3
+  }
+ ]
+}

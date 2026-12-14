@@ -21,7 +21,7 @@ VENV = ROOT / ".venv"
 IS_WIN = os.name == "nt"
 VPY = VENV / ("Scripts/python.exe" if IS_WIN else "bin/python")
 DEFAULT_VOICE = "en_US-joe-medium"
-ALL_VOICES = ["en_US-joe-medium", "en_US-john-medium", "en_US-bryce-medium", "en_US-norman-medium", "en_US-kristin-medium"]
+ALL_VOICES = ["en_US-joe-medium", "en_US-john-medium", "en_US-bryce-medium", "en_US-norman-medium", "en_US-kristin-medium", "pt_BR-faber-medium"]
 LIBS = "import skia, piper, numpy, PIL, imageio_ffmpeg"
 ENV = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
 
