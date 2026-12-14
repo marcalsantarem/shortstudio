@@ -242,7 +242,7 @@
    "transition": "flash",
    "card": {
     "text": "11 SET · 8:43",
-    "sub": "3 MINUTOS ANTES DO IMPACTO"
+    "sub": "ANTES DO 1º IMPACTO"
    },
    "sfx": [
     {
@@ -311,7 +311,7 @@
      "id": "sneha",
      "x": 520,
      "facing": -1,
-     "walk_to": 180,
+     "walk_to": 260,
      "walk_time": 2.2,
      "pose": "run",
      "face": "shock"
@@ -481,7 +481,8 @@
     "face": "scared",
     "y": 1540,
     "scale": 1.35,
-    "seed": 9
+    "seed": 9,
+    "hats": ["none", "cap"]
    },
    "fx": [
     {
