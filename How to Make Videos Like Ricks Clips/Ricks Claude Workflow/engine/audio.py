@@ -12,6 +12,7 @@ VOICES = {
     "bryce": "en_US-bryce-medium",    # male, younger
     "norman": "en_US-norman-medium",  # male, older
     "kristin": "en_US-kristin-medium",  # female
+    "faber": "pt_BR-faber-medium",    # male, Brazilian Portuguese
 }
 DEFAULT_VOICE = "joe"
 
@@ -79,8 +80,10 @@ def speakable(text):
 
 def tts(text, model, speed=1.0):
     """Speak one line. Returns mono float32 at SR, with silence trimmed off both ends."""
+    import os
     from piper import SynthesisConfig
-    text = speakable(text)
+    if os.path.basename(str(model)).startswith("en_"):
+        text = speakable(text)
     voice = _load_voice(model)
     cfg = SynthesisConfig(length_scale=1.0 / speed, noise_scale=0.75, noise_w_scale=0.9)
     pcm = np.concatenate([c.audio_float_array for c in voice.synthesize(text, syn_config=cfg)])
